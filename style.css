@@ -51,20 +51,20 @@ h1 { margin: 0 0 18px; font-size: 40px; line-height: 1.15; font-weight: 500; }
 .hero-photo-wrap {
   display: block;
   justify-self: center;
-  width: calc(var(--portrait-height) * 0.9);
-  height: var(--portrait-height);
+  width: var(--portrait-height);
+  height: calc(var(--portrait-height) * 1.25);
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--paper);
 }
+
 .hero-photo {
   display: block;
   width: 100%;
-  /* Trim the bottom just above the point where the shoulders reach the sides of the photo. */
-  height: 104%;
-  object-fit: contain;
-  object-position: center top;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 .phd-note { margin-top: 14px; font-size: 16px; color: var(--muted); }
 .phd-note a { white-space: nowrap; }
