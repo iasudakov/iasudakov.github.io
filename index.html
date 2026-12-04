@@ -93,10 +93,21 @@
             <p class="authors">Ilya Drobyshevskiy*, <strong>Ilia Sudakov*</strong>, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, Viacheslav Meshchaninov, Nikita Gushchin, Dmitry Baranchuk</p>
             <div class="paper-meta"><span class="venue">Preprint · 2026</span><span class="distinction">Earlier version: DiffuLM 2026 oral</span></div>
             <div class="paper-links"><a href="https://arxiv.org/abs/2610.06648">Paper</a><a href="https://github.com/yandex-research/dlm-mmd">Code</a></div>
-            <p class="paper-description">Matching generated and reference text in contextual representation space provides a post-training objective for diffusion language models. On GSM8K, a 16B DMax model decodes about <strong>12% more tokens per forward pass</strong> at the same 92.1% accuracy as the published DMax-Math baseline.</p>
-            <details>
+            <p class="paper-description">
+            We fine-tuned diffusion language models to match the distributions of
+            contextual token features in generated and reference text. Across four math
+            benchmarks, our 16B model generated
+            <strong>10–17% more tokens per forward pass</strong> while matching or
+            improving on the published DMax-Math accuracy.
+          </p>
+          <details>
             <summary>My contribution</summary>
-            <p>I led the discrete diffusion post-training branch, proposed REINFORCE optimization and cross-sequence comparisons to account for dependence between token features, and adapted the method to 16B DMax models.</p>
+            <p>
+              I led the work on discrete diffusion models. I used policy gradients to
+              train on several completions sampled from a single denoiser pass. Because
+              tokens within a completion share context, I proposed estimating the MMD
+              reward using pairs of features from independently sampled completions.
+            </p>
           </details>
           </div>
         </article>
