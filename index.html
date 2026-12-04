@@ -57,10 +57,26 @@
             <p class="authors"><strong>Ilia Sudakov</strong>, Artem Babenko, Dmitry Baranchuk</p>
             <div class="paper-meta"><span class="venue accepted">ECCV 2026</span></div>
             <div class="paper-links"><a href="https://arxiv.org/abs/2603.19122">Paper</a><a href="https://github.com/yandex-research/ar-classifier">Code</a></div>
-            <p class="paper-description">A fixed token order limits autoregressive image classifiers. Averaging log-likelihood scores across token orders improves classification, with up to <strong>25× faster inference</strong> than the evaluated DiT classifiers.</p>
-            <details>
+            <p class="paper-description">
+            Changing the order in which a pretrained image generator scores tokens can change
+            its predicted class. Different orders pick up on different parts of the object.
+            Our <strong>order-marginalized classifier</strong> combines these cues by averaging
+            class-conditional log-likelihoods across random token orders and choosing the
+            highest-scoring class. On an ImageNet validation subset, it outperformed the
+            diffusion classifiers we tested, with up to <strong>25× faster inference</strong>
+            than DiT.
+          </p>
+          <details>
             <summary>My contribution</summary>
-            <p>I hypothesized that combining log-likelihood scores across token orders would improve classification and developed order-averaged scoring with RandAR. I also identified the objective’s equivalence in expectation to a masked-diffusion evidence lower bound.</p>
+            <p>
+              I developed order-marginalized scoring for image classification with RandAR,
+              which scores all image tokens in one forward pass per class and order.
+              I showed that, after per-token normalization, this objective agrees in
+              expectation with the masked-diffusion evidence lower bound for the same model.
+              With just one pass per class, autoregressive scoring reached
+              <strong>58.6% top-1 accuracy on ImageNet</strong>, compared with
+              <strong>34.8%</strong> for masked-diffusion scoring.
+            </p>
           </details>
           </div>
         </article>
