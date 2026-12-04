@@ -13,6 +13,7 @@
   <link rel="canonical" href="https://iasudakov.github.io/">
   <title>Ilia Sudakov — Generative Models</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/publications/figures.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -46,7 +47,9 @@
 
         <article class="paper" id="c2" aria-labelledby="c2-title">
           <figure class="paper-figure">
-            <a href="assets/ar-classifier-padded.png" aria-label="Enlarge the order-marginalized classification diagram"><img src="assets/ar-classifier-padded.png" alt="Method diagram: image tokens are evaluated in multiple orders and their class-conditional scores are combined." width="932" height="491" loading="lazy"></a>
+            <a href="assets/publications/ar-classifier.svg" aria-label="Enlarge the order-marginalized classification diagram">
+              <img src="assets/publications/ar-classifier.svg" alt="A VQ-VAE encodes a horse photograph. Image and position tokens are permuted, conditioned on each candidate class, and scored by RandAR. Scores are combined across the same token orders for every class." width="950" height="500" loading="lazy">
+            </a>
             <figcaption>Classification across token orders</figcaption>
           </figure>
           <div class="paper-body">
@@ -64,7 +67,9 @@
 
         <article class="paper" id="p1" aria-labelledby="p1-title">
           <figure class="paper-figure">
-            <a href="assets/mmd-padded.png" aria-label="Enlarge the representation-space MMD diagram"><img src="assets/mmd-padded.png" alt="Generated and reference samples pass through a frozen diffusion language model; MMD compares their contextual features." width="4147" height="2183" loading="lazy"></a>
+            <a href="assets/publications/representation-mmd.svg" aria-label="Enlarge the representation-space MMD diagram">
+              <img src="assets/publications/representation-mmd.svg" alt="Reference and generated samples pass through one frozen diffusion language model. Token-level RBF MMD compares the two sets of contextual features." width="950" height="500" loading="lazy">
+            </a>
             <figcaption>Matching contextual representations</figcaption>
           </figure>
           <div class="paper-body">
@@ -82,8 +87,8 @@
 
         <article class="paper" id="p4" aria-labelledby="p4-title">
           <figure class="paper-figure">
-            <a href="https://quickjkee.github.io/registers-project-page/" aria-label="Open the Registers Matter project page">
-              <img src="assets/registers-project.png" alt="The original image and pixel-space diffusion transformer feature maps generated with and without registers." width="797" height="625" loading="lazy">
+            <a href="assets/publications/register-features-full.svg" data-full-alt="Ibex and hound reference photographs with their patch-feature maps. A cat is shown with maps from blocks 5, 6, and 7. Both sets compare pDiT-B/16 with and without registers at t = 0.1." aria-label="Enlarge the register-token feature maps, including three blocks for the cat">
+              <img src="assets/publications/register-features.svg" alt="An ibex and a hound, each with its pDiT-B/16 patch-feature maps. For each animal the photograph is on the left, the map with registers in the middle, and the map without registers on the right." width="950" height="500" loading="lazy">
             </a>
             <figcaption>Register-token feature maps</figcaption>
           </figure>
@@ -102,7 +107,9 @@
 
         <article class="paper" id="p3" aria-labelledby="p3-title">
           <figure class="paper-figure">
-            <a href="assets/spectral-reconstruction.png" aria-label="Enlarge the token-position reconstruction example"><img src="assets/spectral-reconstruction.png" alt="Original tokens and reconstructions from low- and high-frequency representations. Green marks correct positions; red outlines repeated-token runs in the low-frequency reconstruction." width="1089" height="594" loading="lazy"></a>
+            <a href="assets/publications/spectral-reconstruction.svg" aria-label="Enlarge the position-aligned token reconstructions">
+              <img src="assets/publications/spectral-reconstruction.svg" alt="Eight original tokens and their low- and high-band reconstructions at positions 920 to 927. Green cells mark exact positional matches. Red outlines identify repeated tokens in the low-band reconstruction." width="950" height="500" loading="lazy">
+            </a>
             <figcaption>Token positions in reconstruction</figcaption>
           </figure>
           <div class="paper-body">
