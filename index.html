@@ -133,10 +133,23 @@
             <p class="authors">Nikita Starodubcev, Denis Kuznedelev, <strong>Ilia Sudakov</strong>, Viacheslav Meshchaninov, Dmitry Baranchuk</p>
             <div class="paper-meta"><span class="venue">Preprint · 2026</span></div>
             <div class="paper-links"><a href="https://openreview.net/forum?id=9D0MMjtW7l">Paper</a></div>
-            <p class="paper-description">Frequency-domain analysis reveals approximate power-law spectra in text representations. High-frequency components carry important information about token identity and position.</p>
+            <p class="paper-description">
+              When we reconstructed text from different frequency bands of a language model’s
+              hidden states, both bands recovered many of the same tokens. Hovewer, the high-frequency
+              band was better at <strong>putting them in the right positions</strong>. This
+              motivated Haar Delay, which denoises the two bands on different schedules.
+            </p>
             <details>
-            <summary>My contribution</summary>
-            <p>I conducted the initial Fourier analysis across token positions and identified approximate power-law spectral decay. I designed frequency-band removal and noise interventions to study token reconstruction and positional errors.</p>
+              <summary>My contribution</summary>
+              <p>
+              I applied a Fourier transform along the token sequence and found that
+              spectral power in language model hidden states decays approximately as a
+              power law. I then designed a reconstruction experiment to
+              <strong>separate token identity from token position</strong>. After isolating
+              each frequency band, I scored the same reconstructions twice. The two bands
+              performed similarly when I ignored token order, but high frequencies had a
+              clear advantage when each token had to match its original position.
+            </p>  
           </details>
           </div>
         </article>
