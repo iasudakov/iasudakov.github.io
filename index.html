@@ -124,10 +124,23 @@
             <p class="authors">Nikita Starodubcev, <strong>Ilia Sudakov*</strong>, Ilya Drobyshevskiy*, Artem Babenko, Dmitry Baranchuk</p>
             <div class="paper-meta"><span class="venue">Preprint · 2026</span><span class="distinction">Earlier version accepted at SPIGM (ICML 2026 workshop)</span></div>
             <div class="paper-links"><a href="https://arxiv.org/abs/2605.16147">Paper</a><a href="https://github.com/quickjkee/register-guidance">Code</a><a href="https://quickjkee.github.io/registers-project-page/">Project page</a></div>
-            <p class="paper-description">Register tokens improve pixel-space diffusion transformers even when patch-token outliers are absent. Their effect on intermediate features motivates <strong>Register Guidance</strong>, which improves generation quality.</p>
+            <p class="paper-description">
+              Register tokens improve pixel-space diffusion transformers even when
+              patch-token outliers are absent. We found that registers produce cleaner
+              feature maps at high noise levels. Our <strong>Register Guidance</strong>
+              method improves image generation by amplifying the difference between
+              predictions made with and without registers.
+            </p>
             <details>
             <summary>My contribution</summary>
-            <p>I analyzed activations with and without registers and used linear probes to study the image information they encode. I evaluated register count, layer placement, and activation regularization to investigate their effects on image-token representations and generation quality.</p>
+              <p>
+              I probed individual register tokens to see what information they carried
+              about the image. To test how registers affected generation, I varied their
+              number and placement across layers and compared patch activations with and
+              without them. We found that some registers encoded global information about
+              the image and that adding registers made
+              <strong>patch features spatially smoother, especially at high noise levels</strong>.
+            </p>
           </details>
           </div>
         </article>
