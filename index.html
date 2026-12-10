@@ -3,52 +3,104 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ilia Sudakov studies generative models for vision and language at Yandex Research and HSE University, with a focus on representations, training objectives, and efficient inference.">
-  <meta name="theme-color" content="#fcfcfb">
+  <title>Ilia Sudakov — Generative Models for Language and Vision</title>
+  <meta name="author" content="Ilia Sudakov">
+  <meta name="description" content="Ilia Sudakov studies probabilistic generative models for language and vision at Yandex Research and HSE University. He is seeking a PhD position for fall 2027.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://iasudakov.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Ilia Sudakov — Generative Models">
-  <meta property="og:description" content="Research on generative models for vision and language. Seeking PhD opportunities starting in Fall 2027.">
+  <meta property="og:site_name" content="Ilia Sudakov">
+  <meta property="og:title" content="Ilia Sudakov — Generative Models for Language and Vision">
+  <meta property="og:description" content="Ilia Sudakov studies probabilistic generative models for language and vision at Yandex Research and HSE University. He is seeking a PhD position for fall 2027.">
   <meta property="og:url" content="https://iasudakov.github.io/">
   <meta property="og:image" content="https://iasudakov.github.io/assets/ilia-sudakov-headshot.jpg">
-  <link rel="canonical" href="https://iasudakov.github.io/">
-  <title>Ilia Sudakov — Generative Models</title>
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="928">
+  <meta property="og:image:height" content="1160">
+  <meta property="og:image:alt" content="Portrait of Ilia Sudakov">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="assets/publications/figures.css">
-  <link rel="icon" href="/favicon.ico">
+  <script src="figure-viewer.js" defer></script>
+  <link rel="icon" href="favicon.ico">
 </head>
-<link rel="stylesheet" href="contact-links.css">
-<body>
+<body id="home">
   <a class="skip" href="#main">Skip to content</a>
+  <nav class="section-nav" aria-label="Page sections">
+    <div class="section-nav-links">
+      <a href="#home">Home</a>
+      <a href="#selected-works">Selected Works</a>
+      <a href="#teaching">Teaching and talks</a>
+      <a href="#honors">Honors</a>
+    </div>
+  </nav>
   <div class="page">
     <main id="main">
-      <header class="hero" id="about" aria-label="About Ilia Sudakov">
-        <div class="hero-text">
-          <h1>Ilia Sudakov</h1>
-          <div class="bio">
-            <p>I’m a research intern at <a href="https://research.yandex.com/">Yandex Research</a>, working with <a href="https://dbaranchuk.github.io/">Dmitry Baranchuk</a>. Alongside my research, I’m pursuing a master’s degree at <a href="https://www.hse.ru/en/">HSE University</a> and studying at <a href="https://dataschool.yandex.com/">YSDA</a>.</p>
-            <p>I study probabilistic <strong>generative models for language and vision</strong>. I want to develop new generative methods and improve existing models through post-training and more efficient sampling. I explore how the choice of representation and training objective shapes what a model learns about its data, and how that knowledge can be used for tasks beyond generation.</p>          </div>
-            <p>I previously worked on optimization at the <a href="https://cs.hse.ru/en/iai/hdilab/about">HDI Lab</a> and on optimal transport at the <a href="https://cs.hse.ru/en/iai/bayeslab/">Bayes Lab</a>.</p>
+      <div class="intro-layout">
+        <header class="profile" id="about" aria-labelledby="profile-name">
+          <a class="hero-photo-wrap" href="assets/ilia-sudakov-headshot.jpg" aria-label="Open profile photo of Ilia Sudakov">
+            <img class="hero-photo" src="assets/ilia-sudakov-headshot.jpg" alt="Ilia Sudakov" width="928" height="1160" fetchpriority="high">
+          </a>
+          <h1 id="profile-name">Ilia Sudakov</h1>
+          <div class="affiliation">
+            <p>Research Resident at <a href="https://research.yandex.com/">Yandex Research</a></p>
+            <p>MSc student at <a href="https://www.hse.ru/en/">HSE</a> &amp; <a href="https://dataschool.yandex.com/">YSDA</a></p>
+          </div>
           <nav class="links" aria-label="Contact and profiles">
-            <a href="mailto:iasudakov@icloud.com"><svg class="profile-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M3 5h18a1 1 0 0 1 1 1v1l-10 6L2 7V6a1 1 0 0 1 1-1Zm19 4.3V18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V9.3l9.49 5.69a1 1 0 0 0 1.02 0L22 9.3Z"/></svg><span>Email</span></a>
-            <a href="https://drive.google.com/file/d/1Gj2okXG1hde-s6m6ULYeYpYYOn-B_Lpt/view?usp=sharing"><svg class="profile-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5 2h9l5 5v15H5V2Zm9 1.8V8h4.2L14 3.8ZM8 12v1.5h8V12H8Zm0 4v1.5h8V16H8Z" clip-rule="evenodd"/></svg><span>CV</span></a>
-            <a href="https://scholar.google.com/citations?user=R4hnjs4AAAAJ"><svg class="profile-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 3 1 8l11 5 9-4.09V16h2V8L12 3Z"/><path d="M5 11.6v4.15C5 17.55 8.13 19 12 19s7-1.45 7-3.25V11.6l-7 3.2-7-3.2Z"/></svg><span>Google Scholar</span></a>
-            <a href="https://github.com/iasudakov"><svg class="profile-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 .8a11.3 11.3 0 0 0-3.57 22c.57.1.77-.25.77-.55v-2.1c-3.15.68-3.81-1.34-3.81-1.34-.52-1.31-1.26-1.66-1.26-1.66-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.73-1.51-2.51-.29-5.16-1.26-5.16-5.6 0-1.23.44-2.23 1.17-3.02-.12-.28-.51-1.43.11-2.99 0 0 .95-.3 3.1 1.16a10.83 10.83 0 0 1 5.65 0c2.16-1.46 3.1-1.16 3.1-1.16.62 1.56.23 2.71.11 2.99.73.79 1.17 1.79 1.17 3.02 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.1v3.1c0 .31.21.66.78.55A11.3 11.3 0 0 0 12 .8Z"/></svg><span>GitHub</span></a>
-            <a href="https://t.me/iasudakov"><svg class="profile-icon" viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.2 3.1 2.8 10.2c-1.3.5-1.3 1.2-.2 1.6l4.7 1.5 1.8 5.4c.2.6.1.8.7.8.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.6.3 1.8-.9l3.1-14.6c.3-1.5-.6-2.2-1.6-1.7ZM8 13l10.6-6.7c.5-.3 1-.1.6.3l-8.7 7.9-.3 3.1L8 13Z" clip-rule="evenodd"/></svg><span>Telegram</span></a>
+            <!-- Google Scholar icon by Academicons (SIL OFL 1.1). Font Awesome Free 6.4.2 icons © 2023 Fonticons, Inc. (CC BY 4.0, https://fontawesome.com/license/free). -->
+            <div class="profile-links">
+              <a href="https://scholar.google.com/citations?user=R4hnjs4AAAAJ" title="Google Scholar">
+                <svg class="profile-icon" viewBox="0 0 384 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M 343.75868,106.66243 V 79.430205 L 363.52365,63.999997 H 149.63354 L 20.476345,176.2736 h 85.656075 c -0.15534,2.12494 -0.21914,4.04644 -0.21914,6.22563 0,20.84472 7.2192,38.08662 21.67203,51.86089 14.45284,13.79702 32.25124,20.64784 53.32651,20.64784 4.92319,0 9.75059,-0.36794 14.43842,-1.02419 -2.90722,6.50082 -4.37457,12.52302 -4.37457,18.14228 0,9.87526 4.49924,20.4304 13.46715,31.6418 -39.23377,2.6705 -68.06112,9.73264 -86.43702,21.16322 -10.53108,6.49907 -19.000207,14.70396 -25.390349,24.5311 -6.390569,9.89933 -9.577754,20.51525 -9.577754,31.9616 0,9.64822 2.062375,18.33611 6.21907,26.06233 4.156694,7.7263 9.577757,14.07047 16.312223,18.98408 6.71825,4.96781 14.46899,9.10088 23.219,12.46874 8.73429,3.34378 17.40643,5.71858 26.06106,7.06258 8.62707,1.34222 17.20471,1.9985 25.70579,1.9985 13.46887,0 26.95353,-1.73428 40.54711,-5.18707 13.56165,-3.48461 26.28022,-8.64143 38.17105,-15.4927 11.85935,-6.80488 21.51545,-16.0865 28.9219,-27.7183 7.39024,-11.67998 11.09457,-24.80499 11.09457,-39.33613 0,-11.01584 -2.24964,-21.03852 -6.7502,-30.14073 -4.46864,-9.07202 -9.93785,-16.54102 -16.45271,-22.34403 -6.5008,-5.81263 -12.99987,-11.15539 -19.51512,-15.9679 -6.50083,-4.84488 -12.00021,-9.75058 -16.46884,-14.8129 -4.4848,-5.04657 -6.73444,-10.05419 -6.73444,-14.98395 0,-4.92145 1.73422,-9.67183 5.21588,-14.26559 3.45451,-4.6095 7.67376,-9.04795 12.60967,-13.30571 4.93756,-4.24944 9.87523,-8.96788 14.79665,-14.13302 4.92147,-5.14719 9.14072,-11.82739 12.60971,-20.00822 3.48467,-8.17907 5.20318,-17.44489 5.20318,-27.75679 0,-13.4527 -2.54714,-24.46065 -7.54735,-33.31348 -0.59369,-1.02243 -1.21757,-1.80338 -1.87511,-3.02225 l 56.90745,-46.672136 v 17.118526 c -7.39373,0.92969 -6.62422,5.34582 -6.62422,10.6352 v 128.66719 c 0,5.95832 4.8751,10.83382 10.83386,10.83382 h 3.98869 c 5.95835,0 10.83386,-4.87506 10.83386,-10.83382 V 117.29282 c 0,-5.27669 0.77741,-9.68801 -6.56167,-10.63039 z M 236.39865,329.14114 c 1.14099,0.7503 3.7039,2.78075 7.7184,6.03838 4.0495,3.24319 6.797,5.69582 8.26567,7.41432 1.43851,1.66381 3.5792,4.16501 6.37617,7.54734 2.81268,3.3744 4.7184,6.30394 5.71853,8.73425 1.00016,2.4767 2.01603,5.46089 3.04636,8.94556 0.98567,3.44488 1.48486,6.97595 1.48486,10.56169 0,17.04813 -6.56338,29.68007 -19.65604,37.85915 -13.125,8.18083 -28.76651,12.27368 -46.93767,12.27368 -9.18709,0 -18.2031,-1.09289 -27.06247,-3.1951 -8.84322,-2.11665 -17.31192,-5.3362 -25.39035,-9.60185 -8.07846,-4.25771 -14.57754,-10.20337 -19.50072,-17.79659 -4.93764,-7.64012 -7.40645,-16.41464 -7.40645,-26.24962 0,-10.32022 2.79692,-19.28987 8.42233,-26.90588 5.59343,-7.62564 12.93774,-13.3919 22.03208,-17.3154 9.0624,-3.94582 18.24946,-6.74232 27.56166,-8.39827 9.31221,-1.7023 18.79679,-2.555 28.43842,-2.555 4.46862,0 7.93582,0.25115 10.40465,0.69607 0.45456,0.21918 3.03188,2.07025 7.73456,5.56326 4.70401,3.46237 7.62565,5.59519 8.75047,6.38401 z m -3.35823,-100.5779 c -7.40648,8.85938 -17.73454,13.2882 -30.95363,13.2882 -11.85933,0 -22.29766,-4.76482 -31.26554,-14.31195 -8.99984,-9.52309 -15.42235,-20.32803 -19.34408,-32.43061 -3.93752,-12.10871 -5.90585,-23.98423 -5.90585,-35.648 0,-13.6942 3.59542,-25.35184 10.7809,-34.97598 7.18727,-9.64952 17.49915,-14.48477 30.93786,-14.48477 11.87507,0 22.37423,5.03825 31.43704,15.15677 9.09434,10.08482 15.60961,21.41303 19.5169,33.96799 3.92176,12.5392 5.87345,24.52979 5.87345,35.98399 0,13.44658 -3.70256,24.60984 -11.07663,33.45436 z"/></svg>
+                <span class="link-label">Google Scholar</span>
+              </a>
+              <a href="https://x.com/sudakov_il" title="X (Twitter) · @sudakov_il">
+                <svg class="profile-icon" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"/></svg>
+                <span class="link-label">X / Twitter</span>
+              </a>
+              <a href="https://github.com/iasudakov" title="GitHub">
+                <svg class="profile-icon" viewBox="0 0 496 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg>
+                <span class="link-label">GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/ilia-sudakov-66599b37b/" title="LinkedIn">
+                <svg class="profile-icon" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>
+                <span class="link-label">LinkedIn</span>
+              </a>
+              <a class="profile-cv" href="https://drive.google.com/file/d/1Gj2okXG1hde-s6m6ULYeYpYYOn-B_Lpt/view?usp=sharing" title="CV">CV</a>
+            </div>
+            <a class="profile-email" href="mailto:iasudakov@icloud.com" aria-label="Email iasudakov@icloud.com">
+              <svg class="email-icon" viewBox="0 0 512 512" fill="currentColor" aria-hidden="true" focusable="false"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg>
+              <span>iasudakov [at] icloud.com</span>
+            </a>
           </nav>
-          <p class="phd-note"><strong>I’m looking for PhD opportunities starting in Fall 2027.</strong> <a href="mailto:iasudakov@icloud.com">Get in touch <span aria-hidden="true">↗</span></a></p>
+        </header>
+        <div class="intro-copy">
+          <div class="bio">
+            <p>I’m a research resident at <a href="https://research.yandex.com/">Yandex Research</a>, working with <a href="https://dbaranchuk.github.io/">Dmitry Baranchuk</a>. Alongside my research, I’m pursuing a master’s degree at <a href="https://www.hse.ru/en/">HSE University</a> and studying at the <a href="https://dataschool.yandex.com/" title="Yandex School of Data Analysis (YSDA)">Yandex School of Data Analysis</a>.</p>
+            <p>I study <strong>probabilistic generative models for language and vision</strong>. I want to develop new generative methods and improve existing models through post-training and more efficient sampling. I explore how the choice of representation and training objective shapes what a model learns about its data, and how that knowledge can be used for tasks beyond&nbsp;generation.</p>
+            <p>I previously worked on optimization at the <a href="https://cs.hse.ru/en/iai/hdilab/about">HDI Lab</a> and on optimal transport at the <a href="https://cs.hse.ru/en/iai/bayeslab/">Bayes&nbsp;Lab</a>.</p>
+          </div>
+          <p class="phd-note">I’m looking for <strong>PhD opportunities</strong> starting in fall 2027. <a href="mailto:iasudakov@icloud.com">Get in touch <span aria-hidden="true">↗</span></a></p>
         </div>
-        <a class="hero-photo-wrap" href="assets/ilia-sudakov-headshot.jpg" aria-label="Open profile photo of Ilia Sudakov">
-          <img class="hero-photo" src="assets/ilia-sudakov-headshot.jpg" alt="Ilia Sudakov" width="995" height="1280" fetchpriority="high">
-        </a>
-      </header>
+      </div>
 
       <section id="research" aria-labelledby="research-title">
-        <div class="section-heading">
-          <h2 id="research-title">Selected publications</h2>
+        <div class="section-heading" id="selected-works">
+          <h2 id="research-title">Selected Works</h2>
           <span class="section-note">* Equal contribution</span>
         </div>
 
         <article class="paper" id="c2" aria-labelledby="c2-title">
+          <div class="paper-info">
+            <h3 id="c2-title"><a href="https://arxiv.org/abs/2603.19122">Revisiting Autoregressive Models for Generative Image Classification</a></h3>
+            <p class="authors"><strong>Ilia Sudakov</strong>, Artem Babenko, Dmitry Baranchuk</p>
+            <div class="paper-resources">
+              <div class="paper-meta">
+                <span class="venue accepted"><a href="https://link.springer.com/chapter/10.1007/978-3-032-37098-3_28">ECCV 2026</a></span>
+              </div>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2603.19122">Paper</a>
+                <a href="https://github.com/yandex-research/ar-classifier">Code</a>
+              </div>
+            </div>
+          </div>
           <figure class="paper-figure">
             <a href="assets/publications/ar-classifier.svg" aria-label="Enlarge the order-marginalized classification diagram">
               <img src="assets/publications/ar-classifier.svg" alt="A VQ-VAE encodes a horse photograph. Image and position tokens are permuted, conditioned on each candidate class, and scored by RandAR. Scores are combined across the same token orders for every class." width="950" height="500" loading="lazy">
@@ -56,35 +108,45 @@
             <figcaption>Classification across token orders</figcaption>
           </figure>
           <div class="paper-body">
-            <h3 id="c2-title"><a href="https://arxiv.org/abs/2603.19122">Revisiting Autoregressive Models for Generative Image Classification</a></h3>
-            <p class="authors"><strong>Ilia Sudakov</strong>, Artem Babenko, Dmitry Baranchuk</p>
-            <div class="paper-meta"><span class="venue accepted">ECCV 2026</span></div>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2603.19122">Paper</a><a href="https://github.com/yandex-research/ar-classifier">Code</a></div>
             <p class="paper-description">
-            Changing the order in which a pretrained image generator scores tokens can change
-            its predicted class. Different orders pick up on different parts of the object.
-            Our <strong>order-marginalized classifier</strong> combines these cues by averaging
-            class-conditional log-likelihoods across random token orders and choosing the
-            highest-scoring class. On an ImageNet, it outperformed the
-            diffusion classifiers, with up to <strong>25× faster</strong>
-            than DiT.
-          </p>
-          <details>
-            <summary>My contribution</summary>
-            <p>
-              I developed order-marginalized scoring for image classification with RandAR,
-              which scores all image tokens in one forward pass per class and order.
-              I showed that, after per-token normalization, this objective agrees in
-              expectation with the masked-diffusion evidence lower bound for the same model.
-              With just one pass per class, autoregressive scoring reached
-              <strong>58.6% top-1 accuracy on ImageNet</strong>, compared with
-              <strong>34.8%</strong> for masked-diffusion scoring.
+              Changing the order in which a pretrained image generator scores tokens can change
+              its predicted class. Different orders pick up on different parts of the object.
+              Our <strong>order-marginalized classifier</strong> combines these cues by averaging
+              class-conditional log-likelihoods across random token orders and choosing the
+              highest-scoring class. On the ImageNet validation subset, our classifier was more
+              accurate than the diffusion baselines we tested. Inference was up to
+              <strong>25× faster</strong> than DiT.
             </p>
-          </details>
+            <details>
+              <summary>My contribution</summary>
+              <p>
+                I developed order-marginalized scoring for image classification with RandAR,
+                which scores all image tokens in one forward pass per class and order.
+                I showed that, after per-token normalization, this objective agrees in
+                expectation with the masked-diffusion evidence lower bound for the same model.
+                With just one pass per class, autoregressive scoring reached
+                <strong>58.6% top-1 accuracy on ImageNet</strong>, compared with
+                <strong>34.8%</strong> for masked-diffusion scoring.
+              </p>
+            </details>
           </div>
         </article>
 
         <article class="paper" id="p1" aria-labelledby="p1-title">
+          <div class="paper-info">
+            <h3 id="p1-title"><a href="https://arxiv.org/abs/2610.06648">Representation-Space MMD for Diffusion Language Models</a></h3>
+            <p class="authors">Ilya Drobyshevskiy*, <strong>Ilia Sudakov*</strong>, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, Viacheslav Meshchaninov, Nikita Gushchin, Dmitry Baranchuk</p>
+            <div class="paper-resources">
+              <div class="paper-meta">
+                <span class="venue">Preprint · 2026</span>
+                <span class="distinction">Earlier version · <a href="https://7amin.github.io/diffulm-neurips2026/papers.html">DiffuLM workshop, NeurIPS 2026</a> (oral)</span>
+              </div>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2610.06648">Paper</a>
+                <a href="https://github.com/yandex-research/dlm-mmd">Code</a>
+              </div>
+            </div>
+          </div>
           <figure class="paper-figure">
             <a href="assets/publications/representation-mmd.svg" aria-label="Enlarge the representation-space MMD diagram">
               <img src="assets/publications/representation-mmd.svg" alt="Reference and generated samples pass through one frozen diffusion language model. Token-level RBF MMD compares the two sets of contextual features." width="950" height="500" loading="lazy">
@@ -92,30 +154,41 @@
             <figcaption>Matching contextual representations</figcaption>
           </figure>
           <div class="paper-body">
-            <h3 id="p1-title"><a href="https://arxiv.org/abs/2610.06648">Representation-Space MMD for Diffusion Language Models</a></h3>
-            <p class="authors">Ilya Drobyshevskiy*, <strong>Ilia Sudakov*</strong>, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, Viacheslav Meshchaninov, Nikita Gushchin, Dmitry Baranchuk</p>
-            <div class="paper-meta"><span class="venue">Preprint · 2026</span><span class="distinction">Earlier version: DiffuLM 2026 oral</span></div>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2610.06648">Paper</a><a href="https://github.com/yandex-research/dlm-mmd">Code</a></div>
             <p class="paper-description">
-            We fine-tuned diffusion language models to match the distributions of
-            contextual token features in generated and reference text. Across four math
-            benchmarks, our 16B model generated
-            <strong>10–17% more tokens per forward pass</strong> while matching or
-            improving on the published DMax-Math accuracy.
-          </p>
-          <details>
-            <summary>My contribution</summary>
-            <p>
-              I led the work on discrete diffusion models. I used policy gradients to
-              train on several completions sampled from a single denoiser pass. Because
-              tokens within a completion share context, I proposed estimating the MMD
-              reward using pairs of features from independently sampled completions.
+              We fine-tuned diffusion language models to <strong>match the distributions of
+              contextual token features in generated and reference text</strong>. Across four math
+              benchmarks, our 16B model generated
+              10–17% more tokens per forward pass while matching or
+              improving on the published DMax-Math accuracy.
             </p>
-          </details>
+            <details>
+              <summary>My contribution</summary>
+              <p>
+                I led the work on discrete diffusion models. I used policy gradients to
+                train on several completions sampled from a single denoiser pass. Because
+                tokens within a completion share context, I proposed estimating the MMD
+                reward using pairs of features from independently sampled completions.
+              </p>
+            </details>
           </div>
         </article>
 
         <article class="paper" id="p4" aria-labelledby="p4-title">
+          <div class="paper-info">
+            <h3 id="p4-title"><a href="https://arxiv.org/abs/2605.16147">Registers Matter for Pixel-Space Diffusion Transformers</a></h3>
+            <p class="authors">Nikita Starodubcev, <strong>Ilia Sudakov*</strong>, Ilya Drobyshevskiy*, Artem Babenko, Dmitry Baranchuk</p>
+            <div class="paper-resources">
+              <div class="paper-meta">
+                <span class="venue">Preprint · 2026</span>
+                <span class="distinction">Earlier version · <a href="https://spigmworkshop2026.github.io/papers/">SPIGM workshop, ICML 2026</a></span>
+              </div>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2605.16147">Paper</a>
+                <a href="https://github.com/quickjkee/register-guidance">Code</a>
+                <a href="https://quickjkee.github.io/registers-project-page/">Project page</a>
+              </div>
+            </div>
+          </div>
           <figure class="paper-figure">
             <a href="assets/publications/register-features-full.svg" data-full-alt="Ibex and hound reference photographs with their patch-feature maps. A cat is shown with maps from blocks 5, 6, and 7. Both sets compare pDiT-B/16 with and without registers at t = 0.1." aria-label="Enlarge the register-token feature maps, including three blocks for the cat">
               <img src="assets/publications/register-features.svg" alt="An ibex and a hound, each with its pDiT-B/16 patch-feature maps. For each animal the photograph is on the left, the map with registers in the middle, and the map without registers on the right." width="950" height="500" loading="lazy">
@@ -123,32 +196,40 @@
             <figcaption>Register-token feature maps</figcaption>
           </figure>
           <div class="paper-body">
-            <h3 id="p4-title"><a href="https://arxiv.org/abs/2605.16147">Registers Matter for Pixel-Space Diffusion Transformers</a></h3>
-            <p class="authors">Nikita Starodubcev, <strong>Ilia Sudakov*</strong>, Ilya Drobyshevskiy*, Artem Babenko, Dmitry Baranchuk</p>
-            <div class="paper-meta"><span class="venue">Preprint · 2026</span><span class="distinction">Earlier version accepted at SPIGM (ICML 2026 workshop)</span></div>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2605.16147">Paper</a><a href="https://github.com/quickjkee/register-guidance">Code</a><a href="https://quickjkee.github.io/registers-project-page/">Project page</a></div>
             <p class="paper-description">
-              Register tokens improve pixel-space diffusion transformers even when
-              patch-token outliers are absent. We found that registers produce cleaner
+              Register tokens <strong>improve pixel-space diffusion transformers even when
+              patch-token outliers are absent</strong>. We found that registers produce cleaner
               feature maps at high noise levels. Our <strong>Register Guidance</strong>
               method improves image generation by amplifying the difference between
               predictions made with and without registers.
             </p>
             <details>
-            <summary>My contribution</summary>
+              <summary>My contribution</summary>
               <p>
-              I probed individual register tokens to see what information they carried
-              about the image. To test how registers affected generation, I varied their
-              number and placement across layers and compared patch activations with and
-              without them. We found that some registers encoded global information about
-              the image and that adding registers made
-              <strong>patch features spatially smoother, especially at high noise levels</strong>. These findings led me to propose guiding generation using the difference between predictions made with and without registers.
-            </p>
-          </details>
+                I probed individual register tokens to see what information they carried
+                about the image. To test how registers affected generation, I varied their
+                number and placement across layers and compared patch activations with and
+                without them. We found that some registers encoded global information about
+                the image and that adding registers made
+                <strong>patch features spatially smoother, especially at high noise levels</strong>. These findings led me to propose guiding generation using the difference between predictions made with and without registers.
+              </p>
+            </details>
           </div>
         </article>
 
         <article class="paper" id="p3" aria-labelledby="p3-title">
+          <div class="paper-info">
+            <h3 id="p3-title"><a href="https://openreview.net/forum?id=9D0MMjtW7l">A Spectral Perspective on Continuous Diffusion Language Models</a></h3>
+            <p class="authors">Nikita Starodubcev, Denis Kuznedelev, <strong>Ilia Sudakov</strong>, Viacheslav Meshchaninov, Dmitry Baranchuk</p>
+            <div class="paper-resources">
+              <div class="paper-meta">
+                <span class="venue">Preprint · 2026</span>
+              </div>
+              <div class="paper-links">
+                <a href="https://openreview.net/forum?id=9D0MMjtW7l">Paper</a>
+              </div>
+            </div>
+          </div>
           <figure class="paper-figure">
             <a href="assets/publications/spectral-reconstruction.svg" aria-label="Enlarge the position-aligned token reconstructions">
               <img src="assets/publications/spectral-reconstruction.svg" alt="Eight original tokens and their low- and high-band reconstructions at positions 920 to 927. Green cells mark exact positional matches. Red outlines identify repeated tokens in the low-band reconstruction." width="950" height="500" loading="lazy">
@@ -156,28 +237,25 @@
             <figcaption>Token positions in reconstruction</figcaption>
           </figure>
           <div class="paper-body">
-            <h3 id="p3-title"><a href="https://openreview.net/forum?id=9D0MMjtW7l">A Spectral Perspective on Continuous Diffusion Language Models</a></h3>
-            <p class="authors">Nikita Starodubcev, Denis Kuznedelev, <strong>Ilia Sudakov</strong>, Viacheslav Meshchaninov, Dmitry Baranchuk</p>
-            <div class="paper-meta"><span class="venue">Preprint · 2026</span></div>
-            <div class="paper-links"><a href="https://openreview.net/forum?id=9D0MMjtW7l">Paper</a></div>
             <p class="paper-description">
-              When we reconstructed text from different frequency bands of a language model’s
-              hidden states, both bands recovered many of the same tokens. Hovewer, the high-frequency
-              band was better at <strong>putting them in the right positions</strong>. This
-              motivated Haar Delay, which denoises the two bands on different schedules.
+              We reconstructed text from the low- and high-frequency bands of a language model’s
+              hidden states. When we ignored token order, the two reconstructions had similar
+              token overlap with the original text. The <strong>high-frequency band recovered
+              more tokens in their original positions</strong>. This motivated Haar
+              Delay, which denoises the two bands on different schedules.
             </p>
             <details>
               <summary>My contribution</summary>
               <p>
-              I applied a Fourier transform along the token sequence and found that
-              spectral power in language model hidden states decays approximately as a
-              power law. I then designed a reconstruction experiment to
-              <strong>separate token identity from token position</strong>. After isolating
-              each frequency band, I scored the same reconstructions twice. The two bands
-              performed similarly when I ignored token order, but high frequencies had a
-              clear advantage when each token had to match its original position.
-            </p>  
-          </details>
+                I applied a Fourier transform along the token sequence and found that
+                spectral power in language model hidden states decays approximately as a
+                power law. I then designed a reconstruction experiment to
+                <strong>separate token identity from token position</strong>. After isolating
+                each frequency band, I scored the same reconstructions twice. The two bands
+                performed similarly when I ignored token order, but high frequencies had a
+                clear advantage when each token had to match its original position.
+              </p>
+            </details>
           </div>
         </article>
       </section>
@@ -185,25 +263,32 @@
       <section id="teaching" aria-labelledby="teaching-title">
         <div class="section-heading"><h2 id="teaching-title">Teaching and talks</h2></div>
         <ul class="activities">
-          <li><span class="activity-date">2025–present</span><div><strong>HSE University</strong><p>Seminar instructor in Deep Learning and lecturer in the Research Seminar.</p></div></li>
-          <li><span class="activity-date">2026–present</span><div><strong>Yandex School of Data Analysis</strong><p>Instructor in Generative Modeling in Computer Vision.</p></div></li>
+          <li><span class="activity-date">2025–present</span><div><strong>HSE University</strong><p>Seminar instructor in <a href="https://www.hse.ru/en/edu/courses/1163567071">Deep Learning</a> and lecturer in the <a href="https://www.hse.ru/en/edu/courses/1163571266">Research Seminar</a>.</p></div></li>
+          <li><span class="activity-date">2026–present</span><div><strong>Yandex School of Data Analysis</strong><p>Instructor in <a href="https://github.com/dbaranchuk/diffusion-course-and-seminars/blob/main/visual_genai_course_2026/README.md">Generative Modeling in Computer Vision</a>.</p></div></li>
           <li><span class="activity-date">2025–present</span><div><strong><a href="https://github.com/dbaranchuk/diffusion-course-and-seminars/blob/main/research_seminars/INDEX.md">Research Seminars on Generative Models</a></strong><p>Presented papers on diffusion language models, image and video generation, and representation learning at reading group meetings.</p></div></li>
-          <li><span class="activity-date">October 2026</span><div><strong><a href="https://cs.hse.ru/en/ml2026/">Fall into ML 2026</a></strong><p>Paper presentation</p></div></li>
+          <li><span class="activity-date">October 2026</span><div><strong><a href="https://cs.hse.ru/en/ml2026/">Fall into ML 2026</a></strong><p>Presented a poster.</p></div></li>
         </ul>
       </section>
 
       <section id="honors" aria-labelledby="honors-title">
         <div class="section-heading"><h2 id="honors-title">Honors</h2></div>
         <ul class="honors">
-          <li><strong><a href="https://cs.hse.ru/en/scientific/" title="Research Committee of the Faculty of Computer Science">Scholarship for Research Contributions</a></strong>, Faculty of Computer Science, HSE University, 2026.</li>
+          <li><strong><a href="https://cs.hse.ru/en/scientific/" title="Research Committee of the Faculty of Computer Science">Scholarship for Research Contributions</a></strong>, Faculty of Computer Science, HSE University, <a href="https://cs.hse.ru/scientific/results2026">2026</a>.</li>
           <li><strong>Gold medal</strong>, <a href="https://izho.kz/">International Zhautykov Olympiad (IZhO)</a>.</li>
           <li><strong>Gold medal</strong>, <a href="https://iepho.su/">Experimental Physics Olympiad (IEPhO)</a>.</li>
-          <li><strong>Prizewinner; highest theoretical-round score</strong>, <a href="https://vos.olimpiada.ru/">All-Russian Physics Olympiad</a>.</li>
+          <li><strong>Prizewinner and top scorer in the theoretical round</strong>, <a href="https://vos.olimpiada.ru/">All-Russian Physics Olympiad</a>.</li>
         </ul>
       </section>
-      <footer><span>Last updated November 2026</span><a href="https://drive.google.com/file/d/1Gj2okXG1hde-s6m6ULYeYpYYOn-B_Lpt/view?usp=sharing">Full CV <span aria-hidden="true">↗</span></a></footer>
+      <footer><span>Last updated December 2026 <span class="credit">· Design inspired by <a href="https://m-arriola.com/">Marianne Arriola</a></span></span><a href="https://drive.google.com/file/d/1Gj2okXG1hde-s6m6ULYeYpYYOn-B_Lpt/view?usp=sharing">CV <span aria-hidden="true">↗</span></a></footer>
     </main>
   </div>
+  <dialog class="viewer" aria-labelledby="viewer-caption">
+    <div class="viewer-bar">
+      <p id="viewer-caption"></p>
+      <form method="dialog"><button type="submit" autofocus>Close</button></form>
+    </div>
+    <img class="viewer-image" alt="">
+  </dialog>
 </body>
 </html>
 
