@@ -154,19 +154,19 @@
           </figure>
           <div class="paper-body">
             <p class="paper-description">
-              We fine-tuned diffusion language models to <strong>match the distributions of
-              contextual token features in generated and reference text</strong>. Across four math
-              benchmarks, our 16B model generated
-              10–17% more tokens per forward pass while matching or
-              improving on the published DMax-Math accuracy.
+              We developed a post-training method for <strong>few-step</strong> in
+              discrete and continuous diffusion language models. A frozen model extracts
+              contextual token features from generated and reference text. We train the
+              generator to minimize the MMD between the two feature distributions.
+              After 400 training steps, DMax-Math 16B model generated
+              <strong>10.3–16.5% more tokens per forward pass</strong> than the
+              baseline, with equal or higher accuracy on all four
+              math benchmarks.
             </p>
             <details>
               <summary>My contribution</summary>
               <p>
-                I led the work on discrete diffusion models. I used policy gradients to
-                train on several completions sampled from a single denoiser pass. Because
-                tokens within a completion share context, I proposed estimating the MMD
-                reward using pairs of features from independently sampled completions.
+                I led the work on discrete diffusion and adapted the method to DMax. I used policy gradients to train on several completions sampled from one denoising pass. Token features within a completion share context, so treating them as independent can bias the maximum mean discrepancy (MMD) estimate. To estimate similarity between generated samples, I proposed pairing features only across independently sampled completions.
               </p>
             </details>
           </div>
