@@ -87,6 +87,46 @@
           <span class="section-note">* Equal contribution</span>
         </div>
 
+        <article class="paper" id="p1" aria-labelledby="p1-title">
+          <div class="paper-info">
+            <h3 id="p1-title"><a href="https://arxiv.org/abs/2610.06648">Representation-Space MMD for Diffusion Language Models</a></h3>
+            <p class="authors">Ilya Drobyshevskiy*, <strong>Ilia Sudakov*</strong>, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, Viacheslav Meshchaninov, Nikita Gushchin, Dmitry Baranchuk</p>
+            <div class="paper-resources">
+              <div class="paper-meta">
+                <span class="venue accepted"><a href="https://iclr.cc/Conferences/2027">ICLR 2027</a></span>
+              </div>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2610.06648">Paper</a>
+                <a href="https://github.com/yandex-research/dlm-mmd">Code</a>
+              </div>
+            </div>
+          </div>
+          <figure class="paper-figure">
+            <a href="assets/publications/representation-mmd.svg" aria-label="Enlarge the representation-space MMD diagram">
+              <img src="assets/publications/representation-mmd.svg" alt="Reference and generated samples pass through one frozen diffusion language model. Token-level RBF MMD compares the two sets of contextual features." width="950" height="500" loading="lazy">
+            </a>
+            <figcaption>Matching contextual representations</figcaption>
+          </figure>
+          <div class="paper-body">
+            <p class="paper-description">
+              We developed a post-training method for <strong>few-step generation</strong>
+              in discrete and continuous diffusion language models. A frozen model extracts
+              contextual token features from generated and reference text. We train the
+              generator to minimize the MMD between the two feature distributions.
+              After 400 training steps, the 16B DMax-Math model generated
+              <strong>10.3–16.5% more tokens per forward pass</strong>, matching or
+              exceeding the published baseline accuracy on all four math benchmarks.
+            </p>
+            <details>
+              <summary>My contribution</summary>
+              <p>
+                I led the work on discrete diffusion and adapted the method to DMax. I used policy gradients to train on several completions sampled from one denoising pass. Token features within a completion share context, so treating them as independent can bias the maximum mean discrepancy (MMD) estimate. To estimate similarity between generated samples, I proposed pairing features only across independently sampled completions.
+              </p>
+            </details>
+          </div>
+        </article>
+
+
         <article class="paper" id="c2" aria-labelledby="c2-title">
           <div class="paper-info">
             <h3 id="c2-title"><a href="https://arxiv.org/abs/2603.19122">Revisiting Autoregressive Models for Generative Image Classification</a></h3>
@@ -132,45 +172,6 @@
           </div>
         </article>
 
-        <article class="paper" id="p1" aria-labelledby="p1-title">
-          <div class="paper-info">
-            <h3 id="p1-title"><a href="https://arxiv.org/abs/2610.06648">Representation-Space MMD for Diffusion Language Models</a></h3>
-            <p class="authors">Ilya Drobyshevskiy*, <strong>Ilia Sudakov*</strong>, Maksim Semenov, Denis Kuznedelev, Maksim Ignatov, Pavel Temirchev, Nikita Balagansky, Viacheslav Meshchaninov, Nikita Gushchin, Dmitry Baranchuk</p>
-            <div class="paper-resources">
-              <div class="paper-meta">
-                <span class="venue accepted"><a href="https://iclr.cc/Conferences/2027">ICLR 2027</a></span>
-              </div>
-              <div class="paper-links">
-                <a href="https://arxiv.org/abs/2610.06648">Paper</a>
-                <a href="https://github.com/yandex-research/dlm-mmd">Code</a>
-              </div>
-            </div>
-          </div>
-          <figure class="paper-figure">
-            <a href="assets/publications/representation-mmd.svg" aria-label="Enlarge the representation-space MMD diagram">
-              <img src="assets/publications/representation-mmd.svg" alt="Reference and generated samples pass through one frozen diffusion language model. Token-level RBF MMD compares the two sets of contextual features." width="950" height="500" loading="lazy">
-            </a>
-            <figcaption>Matching contextual representations</figcaption>
-          </figure>
-          <div class="paper-body">
-            <p class="paper-description">
-              We developed a post-training method for <strong>few-step generation</strong>
-              in discrete and continuous diffusion language models. A frozen model extracts
-              contextual token features from generated and reference text. We train the
-              generator to minimize the MMD between the two feature distributions.
-              After 400 training steps, the 16B DMax-Math model generated
-              <strong>10.3–16.5% more tokens per forward pass</strong>, matching or
-              exceeding the published baseline accuracy on all four math benchmarks.
-            </p>
-            <details>
-              <summary>My contribution</summary>
-              <p>
-                I led the work on discrete diffusion and adapted the method to DMax. I used policy gradients to train on several completions sampled from one denoising pass. Token features within a completion share context, so treating them as independent can bias the maximum mean discrepancy (MMD) estimate. To estimate similarity between generated samples, I proposed pairing features only across independently sampled completions.
-              </p>
-            </details>
-          </div>
-        </article>
-
         <article class="paper" id="p4" aria-labelledby="p4-title">
           <div class="paper-info">
             <h3 id="p4-title"><a href="https://arxiv.org/abs/2605.16147">Registers Matter for Pixel-Space Diffusion Transformers</a></h3>
@@ -190,7 +191,7 @@
             <a href="assets/publications/register-features-full.svg" data-full-alt="Ibex and hound reference photographs with their patch-feature maps. A cat is shown with maps from blocks 5, 6, and 7. Both sets compare pDiT-B/16 with and without registers at t = 0.1." aria-label="Enlarge the register-token feature maps, including three blocks for the cat">
               <img src="assets/publications/register-features.svg" alt="An ibex and a hound, each with its pDiT-B/16 patch-feature maps. For each animal the photograph is on the left, the map with registers in the middle, and the map without registers on the right." width="950" height="500" loading="lazy">
             </a>
-            <figcaption>Register-token feature maps</figcaption>
+            <figcaption>Patch features with and without registers</figcaption>
           </figure>
           <div class="paper-body">
             <p class="paper-description">
