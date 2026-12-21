@@ -154,14 +154,13 @@
           </figure>
           <div class="paper-body">
             <p class="paper-description">
-              We developed a post-training method for <strong>few-step</strong> in
-              discrete and continuous diffusion language models. A frozen model extracts
+              We developed a post-training method for <strong>few-step generation</strong>
+              in discrete and continuous diffusion language models. A frozen model extracts
               contextual token features from generated and reference text. We train the
               generator to minimize the MMD between the two feature distributions.
-              After 400 training steps, DMax-Math 16B model generated
-              <strong>10.3–16.5% more tokens per forward pass</strong> than the
-              baseline, with equal or higher accuracy on all four
-              math benchmarks.
+              After 400 training steps, the 16B DMax-Math model generated
+              <strong>10.3–16.5% more tokens per forward pass</strong>, matching or
+              exceeding the published baseline accuracy on all four math benchmarks.
             </p>
             <details>
               <summary>My contribution</summary>
