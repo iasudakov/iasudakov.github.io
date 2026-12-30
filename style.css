@@ -79,8 +79,24 @@ img { display: block; max-width: 100%; }
   align-items: start;
 }
 .profile { min-width: 0; text-align: center; }
-.hero-photo-wrap { display: block; width: min(100%, 188px); margin-inline: auto; cursor: zoom-in; }
-.hero-photo { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; object-position: center 38%; border-radius: 11px; }
+.hero-photo-wrap {
+  display: block;
+  width: min(100%, 188px);
+  margin-inline: auto;
+  cursor: zoom-in;
+  overflow: hidden;
+  border-radius: 11px;
+}
+
+.hero-photo {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 38%;
+  transform-origin: 85% 30%;
+  transform: scale(1.4);
+}
 h1 {
   margin-top: 20px;
   font-size: 2.5rem;
